@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SADEUS - SUPRÉMATIE</title>
+    <style>
+        :root {
+            --neon-red: #ff0000;
+            --deep-black: #000000;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--deep-black);
+            color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            padding: 60px 20px;
+            border: 1px solid rgba(255, 0, 0, 0.2);
+            margin: 40px 0;
+            background: #080808;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.05);
+        }
+
+        .header-title {
+            font-size: 2.2em;
+            letter-spacing: 5px;
+            color: var(--neon-red);
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            font-weight: 900;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+        }
+
+        .manifesto {
+            font-size: 1.15em;
+            line-height: 1.7;
+            margin-bottom: 40px;
+            font-style: italic;
+            color: #e0e0e0;
+        }
+
+        /* --- LE BOUTON CLIGNOTANT AVEC TON LIEN --- */
+        .whatsapp-btn-flash {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 22px 55px;
+            background-color: var(--neon-red);
+            color: #000;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 1.3em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 8px;
+            cursor: pointer;
+            /* Animation de clignotement */
+            animation: blinking 1.2s infinite;
+            transition: 0.3s ease-in-out;
+        }
+
+        @keyframes blinking {
+            0% { 
+                box-shadow: 0 0 5px var(--neon-red); 
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 40px var(--neon-red), 0 0 60px var(--neon-red); 
+                transform: scale(1.08);
+                background-color: #ff3333;
+            }
+            100% { 
+                box-shadow: 0 0 5px var(--neon-red); 
+                transform: scale(1);
+            }
+        }
+
+        .whatsapp-btn-flash:hover {
+            animation: none;
+            background-color: #ffffff;
+            color: var(--neon-red);
+            box-shadow: 0 0 50px #ffffff;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .footer span {
+            color: var(--neon-red);
+            text-shadow: 0 0 5px var(--neon-red);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-title">SADEUS FAMILY</div>
+
+        <div class="manifesto">
+            ◈ 𝗟𝗮 𝗽𝘂𝗿𝗴𝗲 𝗻𝗼𝘂𝘀 𝗮𝗽𝗽𝗮𝗿𝘁𝗶𝗲𝗻𝘁 𝗻𝗼𝘂𝘀 𝘃𝗶𝘃𝗼𝗻𝘀 𝗾𝘂𝗲 𝗽𝗼𝘂𝗿 𝗹𝗮 𝗱𝗼𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻, 𝗻𝗼𝘂𝘀 𝗱𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝗼𝗻𝘀 𝗹'𝗵𝘂𝗺𝗶𝗹𝗶𝗮𝘁𝗶𝗼𝗻 à 𝗰𝗲𝘂𝘅 𝗾𝘂𝗶 𝗼𝘀𝗲𝗻𝘁 𝗻𝗼𝘂𝘀 𝗱𝗲𝗳𝗶𝗲𝗿 𝗻𝗼𝘂𝘀 𝗻𝗲 𝗰𝗼𝗻𝗻𝗮𝗶𝘀𝘀𝗼𝗻𝘀 𝗽𝗮𝘀 𝗰𝗲 𝗺𝗼𝘁 𝗾𝘂'𝗶𝗹𝘀 𝗮𝗽𝗽𝗲𝗹𝗹𝗲𝗻𝘁 "𝗱𝗲𝗳𝗮𝗶𝘁𝗲" 𝗻𝗼𝘁𝗿𝗲 𝗮𝘀𝗰𝗲𝗻𝘀𝗶𝗼𝗻 𝗲𝘀𝘁 𝘀𝗮𝗻𝘀 𝗲𝗰𝗵𝗲𝗹𝗹𝗲 𝘀𝗲𝘂𝗹𝗲𝘀 𝗹𝗲𝘀 𝗲𝘁𝗼𝗶𝗹𝗲𝘀 𝘀𝗼𝗻𝘁 𝗻𝗼𝘀 𝗰𝗼𝗹𝗹𝗲𝗴𝘂𝗲𝘀 𝗻𝗼𝘂𝘀 𝗻'𝗮𝘃𝗶𝗼𝗻𝘀 𝗽𝗮𝘀 𝗱𝗲 𝗿𝗶𝘃𝗮𝗹𝗲 𝗰𝗮𝗿 𝗹𝗮 𝗽𝗲𝗿𝗳𝗲𝗰𝘁𝗶𝗼𝗻 𝗻'𝒂 𝗽𝗮𝘀 𝗱𝗲 𝗿𝗶𝘃𝗮𝗹𝗲.
+        </div>
+
+        <a href="https://whatsapp.com/channel/0029Vb7Y9vZBKfhrrUEr8s1Z" target="_blank" class="whatsapp-btn-flash">
+            REJOINDRE LA CHAÎNE
+        </a>
+
+        <div class="footer">
+            By <span>RAPHAEL SADEUS</span>
+        </div>
+    </div>
+
+</body>
+</html>
